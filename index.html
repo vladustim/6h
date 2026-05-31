@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Робота із зображеннями</title>
+
+    <style>
+        .background-block {
+            width: 100%;
+            height: 50vh;
+            background-image: url("images/background.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .base64-image {
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Завдання 1: Локальне зображення</h2>
+
+    <img src="images/photo.jpg"
+         width="300"
+         alt="Локальне зображення">
+
+    <h2>Завдання 2: Зображення з Інтернету</h2>
+
+    <a href="https://www.w3schools.com/html/html_images.asp" target="_blank">
+        <img src="https://www.w3schools.com/html/pic_trulli.jpg"
+             alt="Зображення з Інтернету"
+             width="300">
+    </a>
+
+    <h2>Завдання 3: Зображення Base64</h2>
+
+    <img class="base64-image"
+         src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9ImxpZ2h0Ymx1ZSIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjMwIiBmaWxsPSJibHVlIi8+PC9zdmc+"
+         alt="Base64 зображення">
+
+    <h2>Завдання 4: Фонове зображення</h2>
+
+    <div class="background-block"></div>
+
+</body>
+</html>
